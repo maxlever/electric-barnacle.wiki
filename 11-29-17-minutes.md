@@ -1,7 +1,7 @@
 ### meeting minutes -- wednesday, nov. 29 2017
 
 things we did
-- review assignment specifications
+- reviewed assignment specifications
 - researched marine bio background / references
   - barnacles part of food chain
   - they eat dinoflagellates
