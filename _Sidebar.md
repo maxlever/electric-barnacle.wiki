@@ -13,6 +13,8 @@
 
 [[Use Cases]]
 
+[[Tech Proposal]]
+
 # Team roles
 
 [[Project Management]]
