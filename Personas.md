@@ -12,11 +12,12 @@ Earl
 - 55
 - Accountant
 - 2 kids incl. Dana
--Married (?)
+- Married (?)
 - Little art exposure / tech experience
 - Outcome: not be bored
+
 Audrey
-25
+- 25
 - Marketing at Buzzfeed
 - Politically / socially engaged
 - Liberal arts (Vassar)
