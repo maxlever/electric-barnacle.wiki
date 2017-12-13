@@ -15,3 +15,8 @@ Contents:
     - work tasks
     - project management
     - tools: Trello, Github
+
+Todo:
+- write use cases / scenarios
+- pictures of tech
+- additional research documentation (Mark said we could include our previous stuff not necessarily directly related to project; --> Max, maybe Rayyan?)
