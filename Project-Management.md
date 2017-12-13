@@ -1,1 +1,5 @@
-trello + github + respect
+Tools
+
+- Trello
+- Github
+- Public Shaming
