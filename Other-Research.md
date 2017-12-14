@@ -43,7 +43,7 @@ How to design social networks and technologies for online interaction. Interface
 
 Honest Signals, by Sandy Pentland
 
-Nonverbal communication (signaling) unconsciously shapes how we interact, and these signals form a network. Sociometric “badges” are used to sense these patterns of behavior.
+Nonverbal communication (signaling) unconsciously shapes how we interact, and these signals form a network. Sociometric “badges” are used to sense these patterns of behavior. The authors provided a [sociometric badge dataset](http://realitycommons.media.mit.edu/badgedataset.html).
 
 
 [Affective Computing](https://www.pervasive.jku.at/Teaching/_2009SS/SeminarausPervasiveComputing/Begleitmaterial/Related%20Work%20(Readings)/1995_Affective%20computing_Picard.pdf), Picard, 1995
