@@ -1,4 +1,3 @@
-# Background Research
 As our project is an art installation, a good portion of our research has concentrated on examining preexisting art, particularly pieces that have elements of kinetic motion and novel ways of interacting with an audience.
 
 ## Interactive & Kinetic Art
