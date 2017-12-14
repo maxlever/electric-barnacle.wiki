@@ -1,3 +1,5 @@
+[[Home]]
+
 # Summary
 [[Summary]]
 
@@ -22,7 +24,5 @@
 [[Project Management]]
 
 # Other
-
-[[Home]]
 
 [[11 29 17 minutes]]
