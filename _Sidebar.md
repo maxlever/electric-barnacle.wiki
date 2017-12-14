@@ -2,7 +2,9 @@
 [[Summary]]
 
 # Background
-[[Background research]]
+[[Art Research]]
+
+[[Biology Research]]
 
 # Design Process
 [[Timeline]]
