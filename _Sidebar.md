@@ -13,17 +13,15 @@
 # Design Process
 [[Timeline]]
 
-[[Personas]]
+MVP - [[Personas]]
 
-[[MVP]]
+MVP - [[Concept]]
 
-[[Concept]]
+MVP - [[Diagrams]]
 
-[[Diagrams]]
+MVP - [[Scenarios]]
 
-[[Scenarios]]
-
-[[Tech Proposal]]
+MVP - [[Tech Proposal]]
 
 # Team roles
 
