@@ -1,3 +1,4 @@
+Research from earlier in the semester.
 
 [A sociology of the smartphone](https://longreads.com/2017/06/13/a-sociology-of-the-smartphone/)
 
