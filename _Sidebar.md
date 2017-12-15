@@ -31,6 +31,6 @@ MVP - [[Tech Proposal]]
 
 [[Tools]]
 
-# Other
+# Meeting notes
 
 [[11 29 17 minutes]]
