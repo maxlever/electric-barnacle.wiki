@@ -6,7 +6,8 @@ Dana
 - 19
 - French / IR student
 - Goes to gallery 360 every week
-- Outcome: learn about awe as means of raising awareness of environment
+- Feels: stressed, curious
+- Desired Outcome: learn about awe as means of raising awareness of environment
 
 Earl
 - 55
@@ -14,7 +15,8 @@ Earl
 - 2 kids incl. Dana
 - Married (?)
 - Little art exposure / tech experience
-- Outcome: not be bored
+- Feels: tired, bored
+- Desired Outcome: not be bored
 
 Audrey
 - 25
@@ -22,4 +24,5 @@ Audrey
 - Politically / socially engaged
 - Liberal arts (Vassar)
 - Interested in art outside usual space
-- Outcome: Buzzfeed article; “Watch These Robot Sea Creatures Eat Each Other”
+- Feels: excited, curious, distracted
+- Desired Outcome: Buzzfeed article; “Watch These Robot Sea Creatures Eat Each Other”
