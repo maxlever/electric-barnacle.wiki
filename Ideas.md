@@ -29,3 +29,4 @@ Design options / iterations:
 ![](https://lh5.googleusercontent.com/eWkeiCs-KRwlRKW0PNNawGFA8mjn7_rQF-dceAvtVMzPdhNg0BgolAXbH9UhqSv-oW__Ajf9jM68mq2Pr3TLyv5ljSAfP96j1x7XZCGrtklwgX2-7y0JWvrfF4mK86v4JZDZTVREfRo)
 ![](https://i.pinimg.com/originals/15/30/d1/1530d1ab7213deaf857b1650ea74e4ba.jpg)
 5. We decided to go for a combination of all of the above, with mechanical parts and fiber optics for the barnacle, and wire & thread meshes for the zooplankton.
+6. We considered including light projections for having an extra "background organism" but don't think that will be needed or realistic.
