@@ -1,4 +1,4 @@
-Design options considered:
+Design options / iterations:
 
 ### system design
 1. biodiverse ecosystem which includes other organisms (crabs, starfish, mussels); the more diverse it is the healthier it is.
