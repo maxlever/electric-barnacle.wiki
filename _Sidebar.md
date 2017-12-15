@@ -23,9 +23,11 @@ MVP - [[Scenarios]]
 
 MVP - [[Tech Proposal]]
 
-# Team roles
+# Project Management
 
-[[Project Management]]
+[[Team Roles]]
+
+[[Tools]]
 
 # Other
 
