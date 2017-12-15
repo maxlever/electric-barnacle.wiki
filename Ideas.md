@@ -22,6 +22,10 @@ Design options / iterations:
 4. We decided to go with the barnacles and zooplanktons because they are well-studied and would be realistic to implement.
 
 ### materials design
-1. Mechanical parts like MIT's robot anemone
-2. Wire meshes like Ruth Asawa's
-3. Weaved / braided thread
+1. Mechanical parts like MIT's robot anemone.
+2. Fiber Optics.
+3. Wire meshes like Ruth Asawa's.
+4. Weaved / braided thread. Different styles of crochet stitch (sorry these are huge): 
+![](https://lh5.googleusercontent.com/eWkeiCs-KRwlRKW0PNNawGFA8mjn7_rQF-dceAvtVMzPdhNg0BgolAXbH9UhqSv-oW__Ajf9jM68mq2Pr3TLyv5ljSAfP96j1x7XZCGrtklwgX2-7y0JWvrfF4mK86v4JZDZTVREfRo)
+![](https://i.pinimg.com/originals/15/30/d1/1530d1ab7213deaf857b1650ea74e4ba.jpg)
+5. We decided to go for a combination of all of the above, with mechanical parts and fiber optics for the barnacle, and wire & thread meshes for the zooplankton.
