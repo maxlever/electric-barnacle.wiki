@@ -19,7 +19,7 @@
 
 [[Concept]]
 
-[[Diagrams & Renderings]]
+[[Diagrams]]
 
 [[Scenarios]]
 
