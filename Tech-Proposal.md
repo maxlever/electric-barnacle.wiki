@@ -8,5 +8,6 @@
   - grid of wire and thread, held up at intersections by threads, each looping through a pulley and held up by a frame which covers the whole grid. The threads go through keyholes into an obfuscated control box with the motors and arduino.
 ![](https://lh5.googleusercontent.com/GuvTZZhTEixgLzAiPI0Tl5j_QmpEFqMzhzqTIK-CWuXLJesCOLlAywBb9Ga4hJxJdgxmtL29jks1bwIQGBIa3YeyG3OCVHZBcCZnOSVKIzczfLgRVQC0rrUOoQsdboIT7HK_4Q7ktOA)
   - the grid is distributed with led lights representing the zooplankton / dinoflagellates. Wiring will be attached to grid and converge into the control box.
+  - zooplankton dynamics controlled by threads which can move individual parts of grid up and down. Motors can be multiplexed to create global oceanic effects.
 - Depending on required power, may include multiple Arduinos or transition to Raspberry Pi.
 - Class demo: pressure sensor triggering servo motor
