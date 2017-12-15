@@ -8,7 +8,7 @@
 
 [[Biology Research]]
 
-[[Other Research]] (Max)
+[[Other Research]] (Tech & Society - Max)
 
 # Design Process
 [[Timeline]]
