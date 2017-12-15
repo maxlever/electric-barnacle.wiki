@@ -4,11 +4,11 @@
 [[Summary]]
 
 # Background
-[[Art Research]]
+[[Art Research]] (Sarah)
 
-[[Biology Research]]
+[[Biology Research]] (Rayyan)
 
-[[Old Research]] (Max)
+[[Other Research]] (Max)
 
 # Design Process
 [[Timeline]]
