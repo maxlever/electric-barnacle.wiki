@@ -4,9 +4,9 @@
 [[Summary]]
 
 # Background
-[[Art Research]] (Sarah)
+[[Art Research]]
 
-[[Biology Research]] (Rayyan)
+[[Biology Research]]
 
 [[Other Research]] (Max)
 
