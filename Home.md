@@ -8,7 +8,8 @@ Contents:
 3. design process
     - general milestones
     - full personas
-    - renderings, diagrams, etc.
+    - concept: mechanisms, interactions
+    - renderings, diagrams
     - ideas from brainstorming
     - use cases / scenarios
     - tech proposal
