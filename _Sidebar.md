@@ -19,6 +19,8 @@ MVP - [[Personas]]
 
 MVP - [[Concept]]
 
+MVP - [[Ideas]]
+
 MVP - [[Diagrams]]
 
 MVP - [[Scenarios]]
