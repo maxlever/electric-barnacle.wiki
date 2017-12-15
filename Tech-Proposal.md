@@ -2,7 +2,7 @@
 - Barnacles:
   - Fixed plates hold together everything and hides electronics. Will be sculpted or 3d-printed.
   - Dynamic plates have two parts controlled by a motorized hinge.
-  - Cirri will be made of fiber optics. TBD what kind of mechanism to enable un/curl.
+  - Cirri will be made of fiber optics. TBD what kind of mechanism to enable un/curl. SMA?
   - Motion sensors are integrated in the fixed plates to detect human proximity.
 - Zooplankton:
   - grid of wire and thread, held up at intersections by threads, each looping through a pulley and held up by a frame which covers the whole grid. The threads go through keyholes into an obfuscated control box with the motors and arduino.
