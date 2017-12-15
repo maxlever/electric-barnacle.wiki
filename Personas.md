@@ -13,7 +13,7 @@ Earl
 - 55
 - Accountant
 - 2 kids incl. Dana
-- Married (?)
+- Married (but status unclear)
 - Little art exposure / tech experience
 - Feels: tired, bored, proud of kids
 - Desired Outcome: not be bored
