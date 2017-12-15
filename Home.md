@@ -11,7 +11,6 @@ Contents:
     - concept: mechanisms, interactions
     - renderings, diagrams
     - ideas from brainstorming
-    - use cases / scenarios
     - tech proposal
 4. team  roles
     - work tasks
