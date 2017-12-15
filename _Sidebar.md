@@ -10,6 +10,8 @@
 
 [[Other Research]] (Tech & Society - Max)
 
+[[Initial Kinetic Sculpure Research]]
+
 # Design Process
 [[Timeline]]
 
