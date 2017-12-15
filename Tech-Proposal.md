@@ -1,5 +1,12 @@
-- We’ll be using Arduinos to power all components of the experience
-- The barnacle interaction will be based on proximity - motion sensors for Arduino or Kinect depth data
-- We plan to incorporate other sensors as well. Photoresistors measure light level, flex sensors for touch. Different types of interaction for each organism in the ecosystem, or auxiliary interactions for different clusters of barnacles.
-- Depending on final complexity of the proposed ecosystem, may include multiple Arduinos or transition to Raspberry Pi
-Current demo: pressure sensor triggering servo motor
+- We’ll be using Arduino(s) to power all components of the experience
+- Barnacles:
+  - Fixed plates hold together everything and hides electronics. Will be sculpted or 3d-printed.
+  - Dynamic plates have two parts controlled by a motorized hinge.
+  - Cirri will be made of fiber optics. Not sure what kind of mechanism.
+  - Motion sensors are integrated in the fixed plates to detect human proximity.
+- Zooplankton:
+  - grid of wire and thread, held up at intersections by threads, each looping through a pulley and held up by a frame which covers the whole grid. The threads go through keyholes into an obfuscated control box with the motors and arduino.
+![](https://lh5.googleusercontent.com/GuvTZZhTEixgLzAiPI0Tl5j_QmpEFqMzhzqTIK-CWuXLJesCOLlAywBb9Ga4hJxJdgxmtL29jks1bwIQGBIa3YeyG3OCVHZBcCZnOSVKIzczfLgRVQC0rrUOoQsdboIT7HK_4Q7ktOA)
+  - the grid is distributed with led lights representing the zooplankton / dinoflagellates. Wiring will be attached to grid and converge into the control box.
+- Depending on required power, may include multiple Arduinos or transition to Raspberry Pi.
+- Class demo: pressure sensor triggering servo motor
