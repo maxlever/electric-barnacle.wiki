@@ -17,4 +17,4 @@ alternatively: barnacles are on a table / platform below net
 how people might react
 
 ![](https://lh3.googleusercontent.com/wsgjNE2x5MdNKnBNpfSp5zJ0b2vAoVIO14qRc5-7F95KqZMQWeIbJIV4VAFFfuB7X9RgFhCpdWu6oqgyQiI7-7bqhwEicYfIKMO8e3bLbQ1xgxV7EefOB_UzDk0p_5lO_cHLv3IHYL4)
-alternative zooplankton setup: spherical net. barnacles grabs into it
+alternative zooplankton setup: spherical net. barnacles grabs into it, like candy in a bowl
