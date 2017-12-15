@@ -17,7 +17,7 @@
 
 [[MVP]]
 
-[[Use Cases]]
+[[Scenarios]]
 
 [[Tech Proposal]]
 
