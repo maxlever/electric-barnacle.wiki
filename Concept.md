@@ -1,18 +1,14 @@
-Mechanisms
-Barnacle
-Actions: { retract, attack }
-3 components: shell, claw, legs
-Open & curl movements
-Zooplankton
-Actions: { ripple, recoil, inflate }
-Grid geometry held up by threads
-Emulating oceanic movements
-Vertical movements
+### Mechanisms
+1. Barnacle
+- Actions: retract, attack
+- Components: shell, claw, legs
+- Movements: Open, curl
+2. Zooplankton
+- Actions: ripple, recoil, inflate
+- Components: Grid geometry held up by threads
+- Movements: individually vertical, globally pseudo-oceanic movements
 
-Interactions & Reactions
-Barnacles 				Zooplankton
-Reach out to eat zooplankton 	→ 	Recoil & ripple
-Humans 					Barnacles
-Approach barnacles		→ 	Retract
-Humans 					Zooplankton
-Approach barnacles 		→ 	Release & inflate
+### Interactions & Reactions
+- Barnacles: Reach out to eat zooplankton → Zooplankton: Recoil & ripple
+- Humans: Approach barnacles → Barnacles: Retract
+- Humans: Approach barnacles → Zooplankton: Release & inflate
