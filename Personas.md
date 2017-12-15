@@ -6,7 +6,7 @@ Dana
 - 19
 - French / IR student
 - Goes to gallery 360 every week
-- Feels: stressed, curious
+- Feels: stressed, curious, embarrassed that her dad is here
 - Desired Outcome: learn about awe as means of raising awareness of environment
 
 Earl
@@ -15,7 +15,7 @@ Earl
 - 2 kids incl. Dana
 - Married (?)
 - Little art exposure / tech experience
-- Feels: tired, bored
+- Feels: tired, bored, proud of kids
 - Desired Outcome: not be bored
 
 Audrey
