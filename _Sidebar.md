@@ -23,8 +23,6 @@ MVP - [[Ideas]]
 
 MVP - [[Diagrams]]
 
-MVP - [[Scenarios]]
-
 MVP - [[Tech Proposal]]
 
 # Project Management
