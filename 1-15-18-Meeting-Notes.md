@@ -1,4 +1,4 @@
-## Monday 1/15/17 Meeting Notes
+## Monday 1/15/18 Meeting Notes
 
 - Rayyan is in a physiological biology class, which will most likely prove useful for the movements of organisms
 - Reviewing the timeline
