@@ -10,6 +10,7 @@
 - Move stick through a hole with servo 
 - Prototyped a servo pulley system
 - Prototyped 4 servo pulleys attached to net
+- Rayyan worked on a small yarn version of the net
 - Max ordered a soldering kit. Yay!
 
 Questions:
