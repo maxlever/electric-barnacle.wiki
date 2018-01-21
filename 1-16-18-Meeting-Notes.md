@@ -6,7 +6,7 @@
 * net movement: get more servos from Mark
 * Mark's suggestion: wait on the pulley system until we have the net
 
-* barnacle movement: torsinal spring
+* cirra movement: torsinal spring
   * natural state is open, then gets pulled closed
 * barnacle shell: plaster mold
   * sculpt, 3D print
