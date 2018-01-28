@@ -34,7 +34,11 @@ MVP - [[Tech Proposal]]
 # Meeting notes
 
 [[11 29 17 minutes]]
-[[1 15 18 minutes]]
-[[1 16 18 minutes]]
-[[1 21 18 minutes]]
-[[1 23 18 minutes]]
+
+[[1 15 18 meeting notes]]
+
+[[1 16 18 meeting notes]]
+
+[[1 21 18 meeting notes]]
+
+[[1 23 18 meeting notes]]
