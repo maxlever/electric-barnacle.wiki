@@ -30,3 +30,5 @@
     - pulley diagram works? what materials?
     - can obtain kinect for senior show?
     - projector?
+  - also:
+    - build wood frame, model / laser cut the pulley system? what scale? friction, weight issues? attached to ceiling?
