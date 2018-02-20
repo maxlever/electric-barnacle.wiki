@@ -42,4 +42,4 @@ Images:
 - moodboards
 https://trello-attachments.s3.amazonaws.com/5a1f447b7519a8ad6b27268c/5a81e7f6b96b5ed3c7b35c25/6ba91d01362166e357061f3ed7019d00/moodboards.pdf
 - postcards
-https://trello-attachments.s3.amazonaws.com/5a1f447b7519a8ad6b27268c/5a81e7f6b96b5ed3c7b35c25/6ba91d01362166e357061f3ed7019d00/postcards.pdf
+https://trello-attachments.s3.amazonaws.com/5a1f447b7519a8ad6b27268c/5a81e7f6b96b5ed3c7b35c25/c6df0187ed81dbff9abe77f17b09b13d/postcards.pdf
