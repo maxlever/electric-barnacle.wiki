@@ -38,4 +38,4 @@
 
 Images:
 - Net
-[https://trello-attachments.s3.amazonaws.com/5a1f447b7519a8ad6b27268c/5a6e17b15203b50543db956e/f7c0194e4038e67c7c9197faeaea8cb5/3F014729-E2DE-4F25-9BFD-2328B3069694.jpeg]
+https://trello-attachments.s3.amazonaws.com/5a1f447b7519a8ad6b27268c/5a6e17b15203b50543db956e/f7c0194e4038e67c7c9197faeaea8cb5/3F014729-E2DE-4F25-9BFD-2328B3069694.jpeg
