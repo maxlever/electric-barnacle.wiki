@@ -13,7 +13,7 @@
     - 3d model for mold, 4 parts
     - and the positive
   - Max
-    - diagram for pulley system
+    - reading, diagram for pulley system with revolution increase
 - Todo
   - Rayyan
     - iterate designs based on critique
