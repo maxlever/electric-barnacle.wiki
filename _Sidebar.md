@@ -1,4 +1,4 @@
-# Meeting notes / Spring
+# Meeting notes
 
 [[2 19 18 meeting notes]]
 
