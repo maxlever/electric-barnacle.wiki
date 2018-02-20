@@ -1,6 +1,7 @@
 - Progress update
   - Rayyan
     - designs for:
+      - branding guidelines: clean, quiet, powerful
       - logotype for 'we are all in the same boat'
       - postcards: info about barnacles, trophic cascade, mechanics
       - video to be projected
