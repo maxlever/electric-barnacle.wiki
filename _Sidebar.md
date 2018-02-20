@@ -1,36 +1,3 @@
-[[Home]]
-
-# Summary
-[[Summary]]
-
-# Background
-[[Art Research]]
-
-[[Biology Research]]
-
-[[Other Research]] (Tech & Society - Max)
-
-[[Initial Kinetic Sculpure Research]]
-
-# Design Process
-[[Timeline]]
-
-MVP - [[Personas]]
-
-MVP - [[Concept]]
-
-MVP - [[Ideas]]
-
-MVP - [[Diagrams]]
-
-MVP - [[Tech Proposal]]
-
-# Project Management
-
-[[Team Roles]]
-
-[[Tools]]
-
 # Meeting notes
 
 [[11 29 17 minutes]]
@@ -50,3 +17,37 @@ MVP - [[Tech Proposal]]
 [[MaxBotix Ultrasonic Sensor]]
 
 [[2 19 18 meeting notes]]
+
+# Other 
+[[Home]]
+
+## Summary
+[[Summary]]
+
+## Background
+[[Art Research]]
+
+[[Biology Research]]
+
+[[Other Research]] (Tech & Society - Max)
+
+[[Initial Kinetic Sculpure Research]]
+
+## Design Process
+[[Timeline]]
+
+MVP - [[Personas]]
+
+MVP - [[Concept]]
+
+MVP - [[Ideas]]
+
+MVP - [[Diagrams]]
+
+MVP - [[Tech Proposal]]
+
+## Project Management
+
+[[Team Roles]]
+
+[[Tools]]
