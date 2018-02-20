@@ -44,5 +44,5 @@ https://trello-attachments.s3.amazonaws.com/5a1f447b7519a8ad6b27268c/5a81e7f6b96
 - postcards
 https://trello-attachments.s3.amazonaws.com/5a1f447b7519a8ad6b27268c/5a81e7f6b96b5ed3c7b35c25/c6df0187ed81dbff9abe77f17b09b13d/postcards.pdf
 - diagrams (for sketchup)
-https://trello-attachments.s3.amazonaws.com/5a1f447b7519a8ad6b27268c/5a6e21285101283035e84593/62dfb5618147c6f6dac826b78d866a9e/IMG_0319.jpg
-https://trello-attachments.s3.amazonaws.com/5a1f447b7519a8ad6b27268c/5a6e21285101283035e84593/7d47cea4600ddcbb767dba0d391179cd/IMG_0318.jpg
+![](https://trello-attachments.s3.amazonaws.com/5a1f447b7519a8ad6b27268c/5a6e21285101283035e84593/62dfb5618147c6f6dac826b78d866a9e/IMG_0319.jpg)
+![](https://trello-attachments.s3.amazonaws.com/5a1f447b7519a8ad6b27268c/5a6e21285101283035e84593/7d47cea4600ddcbb767dba0d391179cd/IMG_0318.jpg)
