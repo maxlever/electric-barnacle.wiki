@@ -1,24 +1,25 @@
-# Meeting notes
-
-[[11 29 17 minutes]]
-
-[[1 15 18 meeting notes]]
-
-[[1 16 18 meeting notes]]
-
-[[1 21 18 meeting notes]]
-
-[[1 23 18 meeting notes]]
-
-[[1 30 18 Meeting Notes]]
-
-[[2 13 18 Meeting Notes]]
-
-[[MaxBotix Ultrasonic Sensor]]
+# Meeting notes / Spring
 
 [[2 19 18 meeting notes]]
 
-# Other 
+[[MaxBotix Ultrasonic Sensor]]
+
+[[2 13 18 Meeting Notes]]
+
+[[1 30 18 Meeting Notes]]
+
+[[1 23 18 meeting notes]]
+
+[[1 21 18 meeting notes]]
+
+[[1 16 18 meeting notes]]
+
+[[1 15 18 meeting notes]]
+
+[[11 29 17 minutes]]
+
+
+# Other / Fall
 [[Home]]
 
 ## Summary
