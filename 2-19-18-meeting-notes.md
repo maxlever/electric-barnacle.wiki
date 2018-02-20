@@ -10,7 +10,7 @@
     - tested proximity sensor
     - made basic system sim
   - Sarah
-    - 3d model for mold, 4 parts
+    - 3d model for mold, 5 parts
     - and the positive
   - Max
     - reading, diagram for pulley system with revolution increase
