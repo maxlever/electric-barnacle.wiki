@@ -1,0 +1,32 @@
+- Progress update
+  - Rayyan
+    - designs for:
+      - logotype for 'we are all in the same boat'
+      - postcards: info about barnacles, trophic cascade, mechanics
+      - video to be projected
+  - Tracey
+    - tested proximity sensor
+    - made basic system sim
+  - Sarah
+    - 3d model for mold, 4 parts
+    - and the positive
+  - Max
+    - diagram for pulley system
+- Todo
+  - Rayyan
+    - iterate designs based on critique
+  - Tracey
+    - continue tests with sensors
+    - what's the FOV?
+  - Sarah
+    - 3d print
+    - sketchup of max's diagram: to scale
+  - Max
+    - get 3d print once done, spray 'pam', and pour resin
+    - Go to ocean for video
+    - Get measurements from gallery 360
+  - ask Mark:
+    - what thickness for 3d print
+    - pulley diagram works? what materials?
+    - can obtain kinect for senior show?
+    - projector?
