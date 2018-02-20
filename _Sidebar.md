@@ -42,3 +42,11 @@ MVP - [[Tech Proposal]]
 [[1 21 18 meeting notes]]
 
 [[1 23 18 meeting notes]]
+
+[[1 30 18 Meeting Notes]]
+
+[[2 13 18 Meeting Notes]]
+
+[[MaxBotix Ultrasonic Sensor]]
+
+[[2 19 18 meeting notes]]
