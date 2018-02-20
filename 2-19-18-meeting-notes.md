@@ -1,5 +1,6 @@
 - Progress update
   - Rayyan
+    - circular net
     - designs for:
       - branding guidelines: clean, quiet, powerful
       - logotype for 'we are all in the same boat'
@@ -18,7 +19,7 @@
     - iterate designs based on critique
   - Tracey
     - continue tests with sensors
-    - what's the FOV?
+    - test sensor FOV?
   - Sarah
     - 3d print
     - sketchup of max's diagram: to scale
@@ -27,6 +28,7 @@
     - Go to ocean for video
     - Get measurements from gallery 360
   - ask Mark:
+    - sensor FOV?
     - what thickness for 3d print
     - pulley diagram works? what materials?
     - can obtain kinect for senior show?
