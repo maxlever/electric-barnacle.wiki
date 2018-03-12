@@ -1,4 +1,4 @@
-Frame: 30x30 grid of dots
+Frame: 30x30 grid of holes
 
 LEDs: how to attach them to the net, what kind of wire
 
