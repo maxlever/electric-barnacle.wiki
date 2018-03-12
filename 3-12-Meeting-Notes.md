@@ -22,4 +22,4 @@ To-dos:
 - Sarah: Cut test pulley
   - Adjust the pulley system to attach the (thing that sticks up and keeps string taut) to new frame 
 
-See photos: https://trello.com/c/AHvBkuq5/30-prototype-frame-net-barnacles
+See sketches: https://trello.com/c/AHvBkuq5/30-prototype-frame-net-barnacles
