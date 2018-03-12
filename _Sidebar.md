@@ -1,6 +1,6 @@
 # Meeting notes
 
-[[3 12 18 meeting notes]]
+[[3 12 meeting notes]]
 
 [[2 19 18 meeting notes]]
 
