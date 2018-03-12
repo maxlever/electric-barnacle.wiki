@@ -21,3 +21,5 @@ To-dos:
 - Cut out a test frame (5x5) with 6cm between each hole
 - Sarah: Cut test pulley
   - Adjust the pulley system to attach the (thing that sticks up and keeps string taut) to new frame 
+
+See photos: https://trello.com/c/AHvBkuq5/30-prototype-frame-net-barnacles
