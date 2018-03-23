@@ -1,5 +1,7 @@
 # Meeting notes
 
+[[3 22 18 meeting notes]]
+
 [[3 12 meeting notes]]
 
 [[2 19 18 meeting notes]]
@@ -34,7 +36,7 @@
 
 [[Other Research]] (Tech & Society - Max)
 
-[[Initial Kinetic Sculpure Research]]
+[[Initial Kinetic Sculpture Research]]
 
 ## Design Process
 [[Timeline]]
