@@ -2,6 +2,8 @@
 
 [[3 22 18 meeting notes]]
 
+[[3 19 18 meeting notes]]
+
 [[3 12 meeting notes]]
 
 [[2 19 18 meeting notes]]
