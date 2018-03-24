@@ -7,5 +7,5 @@ working session at makerspace
 
 next steps
 - get more wood
-- print gear box
+- refine sketchup for print & print gear box
 - connect net with gears
