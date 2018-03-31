@@ -1,0 +1,7 @@
+- we finally got the pulley completely working, using bottlecap to prevent pulley friction and screwing servo into the wood.
+- the string is a little wobbly, but we were using waxed linen thread for bookbinding so it will likely be ok with normal string.
+- the string was sometimes coming off. solutions:
+     - raise pulley walls
+     - pulley 'guard' like a bicycle mudguard
+- current revolution size gives us a foot of movement, but it might be too jagged. we could make it smoother if we decrease movement.
+     - play around with different pulley sizes
