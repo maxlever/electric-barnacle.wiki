@@ -7,3 +7,4 @@
 - current revolution size gives us a foot of movement, but it might be too jagged. we could make it smoother if we decrease movement.
      - play around with different pulley sizes
 - still waiting on barnacle 3d print
+- rayyan has been working on watercolors for the postcards
