@@ -1,4 +1,5 @@
 - we finally got the pulley completely working, using bottlecap to prevent pulley friction and screwing servo into the wood.
+- we don't really need a whole box for it.
 - the string is a little wobbly, but we were using waxed linen thread for bookbinding so it will likely be ok with normal string.
 - the string was sometimes coming off. solutions:
      - raise pulley walls
