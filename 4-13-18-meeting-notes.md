@@ -1,6 +1,3 @@
-## Next Steps
-**Senior Show Proposal Due 4/8**
-
 ### pulleys
 * ~Buy more wood~
 * GET MORE SERVOS
@@ -45,11 +42,6 @@
 * Where are we putting the Arduinos?
 * Power sources
 * Determine where to put sensor
-
-**Action Items for 4/3:**
-* ~Get wood, washers?, dowels from Home Depot~
-* Cut frame
-* ~Get net from Rayyan~
 
 **Action Items for 4/13:**
 * Sarah: Finish pulley adjustments and cutting(?)
