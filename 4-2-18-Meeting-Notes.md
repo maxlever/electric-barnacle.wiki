@@ -50,3 +50,10 @@
 * ~Get wood, washers?, dowels from Home Depot~
 * Cut frame
 * ~Get net from Rayyan~
+
+**Action Items for 4/13:**
+* Sarah: Finish pulley adjustments and cutting(?)
+* Tracey: Cut strings
+* Tracey: Attach conductive thread + LEDs
+* Max: LED twinkling
+* Max: Diagram for barnacle prototype
