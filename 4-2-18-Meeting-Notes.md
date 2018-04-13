@@ -24,7 +24,7 @@
 
 ### barnacles
 * How many barnacles are we making?
-* Get 3D print of positives from Mark
+* Get other sizes of 3D print positives from Mark
 * Prototype string and servo mechanism with cups and cardboard box
 * Get fiber optics?
 * Make silicon mold
