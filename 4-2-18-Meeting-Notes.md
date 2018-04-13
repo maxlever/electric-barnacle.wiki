@@ -2,8 +2,8 @@
 **Senior Show Proposal Due 4/8**
 
 ### pulleys
-* Buy more wood 
-* Make any adjustments to pulley patterns
+* ~Buy more wood~
+* Make any adjustments to pulley patterns (in progress - Sarah)
 * Cut and assemble 25 pulleys
 * Laser cut and assemble frame
 * Get servo controller shield to work
@@ -13,9 +13,10 @@
 * Use washers to hold pulleys in place
 
 ### LED net
-* Get white and blue LEDs
+* ~Get white and blue LEDs~
+* Cut strings
 * Wrap and solder LEDs to conductive thread
-* Design layout of LEDs 
+* ~Design layout of LEDs~
 * Wrap conductive thread around node lines and attach to actual wire
 * Attach all LEDs to Arduino Mega
 * Figure out and implement the pattern/interaction we want from LEDs: Twinkling?
@@ -24,10 +25,11 @@
 ### barnacles
 * How many barnacles are we making?
 * Get 3D print of positives from Mark
-* Prototype string and servo mechanism with cups
+* Prototype string and servo mechanism with cups and cardboard box
 * Get fiber optics?
 * Make silicon mold
 * Make polyethylene barnacle shells
+* Make "shelf" for barnacles
 * Design placement of barnacles in the space
 * Set up proximity sensor with same Arduino as the barnacle controller
 
@@ -44,6 +46,6 @@
 * Determine where to put sensor
 
 **Action Items for 4/3:**
-* Get wood, washers?, dowels from Home Depot
+* ~Get wood, washers?, dowels from Home Depot~
 * Cut frame
-* Get net from Rayyan
+* ~Get net from Rayyan~
