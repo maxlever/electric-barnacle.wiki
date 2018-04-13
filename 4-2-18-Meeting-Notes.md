@@ -5,7 +5,7 @@
 * ~Buy more wood~
 * Make any adjustments to pulley patterns (in progress - Sarah)
 * Cut and assemble 25 pulleys
-* Laser cut and assemble frame
+* Laser cut and assemble 30x30" frame
 * Get servo controller shield to work
 * Attach all servos to shield and Arduino
 * Figure out what kind of motion we want for the net and implement with the servo controller
