@@ -57,3 +57,6 @@
 * Tracey: Attach conductive thread + LEDs
 * Max: LED twinkling
 * Max: Diagram for barnacle prototype
+* Buy more servos - ask Mark
+* Buy more silicone
+* Buy more resin - ask Mark for kind that dries more quickly
