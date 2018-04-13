@@ -3,6 +3,7 @@
 
 ### pulleys
 * ~Buy more wood~
+* GET MORE SERVOS
 * Make any adjustments to pulley patterns (in progress - Sarah)
 * Cut and assemble 25 pulleys
 * Laser cut and assemble 30x30" frame
