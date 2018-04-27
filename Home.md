@@ -1,3 +1,6 @@
+Spring Documentation: Implementation
+
+Fall Documentation: Research
 Contents:
 1. summary
     - overview
