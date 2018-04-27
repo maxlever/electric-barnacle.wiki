@@ -1,6 +1,6 @@
 # Spring Documentation: Implementation
 
-[Final documentation](Final-documentation.md)
+[Final documentation](Final-documentation)
 
 # Fall Documentation: Research
 Contents:
