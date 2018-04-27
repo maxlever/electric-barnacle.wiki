@@ -1,6 +1,6 @@
-Spring Documentation: Implementation
+# Spring Documentation: Implementation
 
-Fall Documentation: Research
+# Fall Documentation: Research
 Contents:
 1. summary
     - overview
