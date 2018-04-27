@@ -6,7 +6,7 @@
 
 (we are all in the same boat) is a biomimetic art installation which represents an ecosystem in which different organisms in a food chain affect each other. The version created for the senior show immerses the visitor in an underwater experience where creatures shriek and creak as they grow and shrink based on the other organisms present. The installation features a PVC pipe prism holding up a wooden frame with 25 pulleys controlling a growing/retracting string net and lights, a small mat on which to sit on, postcards on marine biology information, and a combination of clear and white barnacles with animated mouths and lit up with lights, along with proximity sensors (not set up at the moment).
 
-videos:
+final installation videos:
 https://photos.app.goo.gl/GPMdTaKFqqiGf9su6
 
 # 2. Background Information
@@ -28,7 +28,11 @@ development
 • Should include walkthrough information for the current MVP
 • Should include information on testing
 
-## Sprints 
+process videos:
+https://photos.google.com/share/AF1QipOIEty0jOn182WQQ1BJOsAPco-DPKStQRjMiOpnYz1pWTH90MGcawUF9vIkKmS5XA?key=ckJycGFXQy04OHNfNzJSS1V2ZmZIZkh3b1RQUWF3
+
+
+## Sprints
 
 Sprint 1 (01/28 — 02/11)
 
@@ -37,12 +41,14 @@ Sprint 2 (02/11 — 02/25)
 - test silicone mold and resin
 
 Sprint 3 (2/25 - 3/11)
-- prototype little net with LEDs and servos
+- prototype little rectangle net with LEDs and servos
+- circular net test
 
 Sprint 4 (3/11 - 3/25)
 - make postcards
 - prototype pulley system
 - test proximity sensor
+- design LED layout on net
 
 Sprint 5 (3/25 - 4/07)
 - prepare poster for rise
@@ -95,9 +101,8 @@ Sprint 7 (4/20 - 4/26)
 - Sarah
   - pulley prototyping and fabrication
   - laser cutting wood components for frame and net
-  -
 - Tracey
-  - software simulation of ecosystem
+  - software simulation of ecosystem (processing)
   - meeting notes tracking
   - proximity sensor testing
   - LED and servo wiring / soldering for net
@@ -105,13 +110,13 @@ Sprint 7 (4/20 - 4/26)
   - lights/pulleys system simulation (processing) and hardware code (arduino)
   - arduino code and hardware setup for barnacles, incl. fiber optic, LEDs, servos
   - laser cutting barnacle box
+  - PVC pipe structure design
 
-## Project management:
+## Project management
   - biweekly sprints
   - weekly meeting notes
-Note: However, our sprint tracking kind of fell off at the end of the semester, and we did not post some meeting notes. The past 2-3 weeks has involved almost daily work sessions as we ramped up final implementation stages.
+  - Note: Our sprint tracking kind of fell off at the end of the semester, and we did not post some meeting notes, instead relying on instant messaging. The last 3 weeks has involved almost daily work sessions/meetings as we ramped up final implementation stages.
 
 # 5. File Manifest
-• This should be essentially a table of contents as to where all the files for this project live and their
-names.
+• This should be essentially a table of contents as to where all the files for this project live and their names.
 • This is used for me to catalog and grade your final projects.
