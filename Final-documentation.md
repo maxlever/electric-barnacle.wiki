@@ -64,7 +64,7 @@ Sprint 7 (4/20 - 4/26)
 • Should include information on the role of each person and their specific work tasks
 • Should reference the team’s project management plan
 
-Roles:
+## Roles:
 - Rayyan
   - graphics
   - art direction
@@ -84,7 +84,7 @@ Roles:
   - wood fabrication
   - resin fabrication
 
-Work tasks (sample):
+## Work tasks:
 - Rayyan
   - postcards
   - design guidelines
@@ -104,7 +104,7 @@ Work tasks (sample):
 - Max
   - lights/pulleys system simulation (processing) and hardware code (arduino)
 
-Project management:
+## Project management:
   - biweekly sprints
   - weekly meeting notes
 Note: However, our sprint tracking kind of fell off at the end of the semester, and we did not post some meeting notes. The past 2-3 weeks has involved almost daily work sessions as we ramped up final implementation stages.
