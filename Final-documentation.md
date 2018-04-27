@@ -26,29 +26,36 @@ to the team and the format of the document
 development
 • Should include walkthrough information for the current MVP
 • Should include information on testing
+
 Sprint 1 (01/28 — 02/11)
+
 Sprint 2 (02/11 — 02/25)
-set design direction
-test silicone mold and resin
+- set design direction
+- test silicone mold and resin
+
 Sprint 3 (2/25 - 3/11)
-prototype little net with LEDs and servos
+- prototype little net with LEDs and servos
+
 Sprint 4 (3/11 - 3/25)
-make postcards
-prototype pulley system
-test proximity sensor
+- make postcards
+- prototype pulley system
+- test proximity sensor
+
 Sprint 5 (3/25 - 4/07)
-prepare poster for rise
-continue pulley prototype
+- prepare poster for rise
+- continue pulley prototype
+
 Sprint 6 (4/07 - 4/20)
-test new pulley prototype
-write code for wavy net / twinkling LED pattern
-send proposal to design show team (accepted... or so we thought)
-get 3d prints, start making silicone molds and resin
+- test new pulley prototype
+- write code for wavy net / twinkling LED pattern
+- send proposal to design show team (accepted... or so we thought)
+- get 3d prints, start making silicone molds and resin
+
 Sprint 7 (4/20 - 4/26)
-simplify pulley by removing gears
-test pulleys & lights
-acquire PVC pipes and paint
-assemble and install in-gallery
+- simplify pulley by removing gears
+- test pulleys & lights
+- acquire PVC pipes and paint
+- assemble and install in-gallery
 
 4. Team member tasks
 • Should include information on the role of each person and their specific work tasks
