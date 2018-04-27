@@ -3,6 +3,7 @@
 
 _• This should be a summary of the team’s idea and the final version created this semester_
 _• Many projects can be better explained with the use of a diagram in the summary_
+## summary
 
 _we are all in the same boat_ is a biomimetic art installation which represents an ecosystem in which different organisms in a food chain affect each other. The version created for the senior show immerses the visitor in an underwater experience where creatures shriek and creak as they grow and shrink based on the other organisms present. The installation features a PVC pipe prism holding up a wooden frame with 25 pulleys controlling a growing/retracting string net and lights, a small mat on which to sit on, postcards on marine biology information, and a combination of clear and white barnacles with animated mouths and lit up with lights, along with proximity sensors (not set up at the moment).
 
@@ -120,3 +121,11 @@ _• Should reference the team’s project management plan_
 # 5. File Manifest
 _• This should be essentially a table of contents as to where all the files for this project live and their names._
 _• This is used for me to catalog and grade your final projects._
+
+# (6. Reflection)
+
+- things we did well
+- things we can improve on
+- things we learned
+- things we liked about the class
+- things we wish the class did better
