@@ -103,6 +103,8 @@ Sprint 7 (4/20 - 4/26)
   - LED and servo wiring / soldering for net
 - Max
   - lights/pulleys system simulation (processing) and hardware code (arduino)
+  - arduino code and hardware setup for barnacles, incl. fiber optic, LEDs, servos
+  - laser cutting barnacle box
 
 ## Project management:
   - biweekly sprints
