@@ -1,4 +1,5 @@
-1. Project Summary
+
+# 1. Project Summary
 
 • This should be a summary of the team’s idea and the final version created this semester
 • Many projects can be better explained with the use of a diagram in the summary
@@ -8,7 +9,7 @@
 videos:
 https://photos.app.goo.gl/GPMdTaKFqqiGf9su6
 
-2. Background Information
+# 2. Background Information
 • This section should include any research the team has done into competitors, technologies, surveys,
 statistics, interviews, etc. in the form of a summary from last semester
 • Include any new information from this semester
@@ -18,7 +19,7 @@ Research was based on a combination of art research, biology research, and techn
 - The central biological component is trophic cascade, which designates the interrelation of organisms in a foodchain.
 - Technology research included looking for different types of hardware and components to implement mechanisms. This included a lot of research into arduino capabilities, but also into mechanical engineering concepts and devices such as gears (revolution change), pulleys, and elastic springs, as well as some research and tests into different mold-making (silicone) and casting (2-part polyurethane, epoxy, 3d print) processes.
 
-3. Design Process and Information
+# 3. Design Process and Information
 • This section should include all information about the design process of the project
 • This can be split based on milestones, sprints, features, process phases, or any other way to makes sense
 to the team and the format of the document
@@ -27,7 +28,7 @@ development
 • Should include walkthrough information for the current MVP
 • Should include information on testing
 
-### Sprints 
+## Sprints 
 
 Sprint 1 (01/28 — 02/11)
 
@@ -59,7 +60,7 @@ Sprint 7 (4/20 - 4/26)
 - acquire PVC pipes and paint
 - assemble and install in-gallery
 
-4. Team member tasks
+# 4. Team member tasks
 • Should include information on the role of each person and their specific work tasks
 • Should reference the team’s project management plan
 
@@ -108,7 +109,7 @@ Project management:
   - weekly meeting notes
 Note: However, our sprint tracking kind of fell off at the end of the semester, and we did not post some meeting notes. The past 2-3 weeks has involved almost daily work sessions as we ramped up final implementation stages.
 
-5. File Manifest
+# 5. File Manifest
 • This should be essentially a table of contents as to where all the files for this project live and their
 names.
 • This is used for me to catalog and grade your final projects.
