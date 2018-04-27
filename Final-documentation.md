@@ -13,9 +13,9 @@ https://photos.app.goo.gl/GPMdTaKFqqiGf9su6
 statistics, interviews, etc. in the form of a summary from last semester
 • Include any new information from this semester
 
-Research was based on a combination of art research, biology research, and technology research. 
-- Art research included biomimetic work such as the robot anemone at MIT and ruth asawa's wire sculptures. 
-- The central biological component is trophic cascade, which designates the interrelation of organisms in a foodchain. 
+Research was based on a combination of art research, biology research, and technology research.
+- Art research included biomimetic work such as the robot anemone at MIT and ruth asawa's wire sculptures.
+- The central biological component is trophic cascade, which designates the interrelation of organisms in a foodchain.
 - Technology research included looking for different types of hardware and components to implement mechanisms. This included a lot of research into arduino capabilities, but also into mechanical engineering concepts and devices such as gears (revolution change), pulleys, and elastic springs, as well as some research and tests into different mold-making (silicone) and casting (2-part polyurethane, epoxy, 3d print) processes.
 
 3. Design Process and Information
@@ -64,27 +64,42 @@ Sprint 7 (4/20 - 4/26)
 Roles:
 - Rayyan
   - graphics
-  - knitting
   - art direction
-  - biology references
+  - biology background
 - Sarah
-  - laser cutting / wood fabrication
-  - arduino programming
-  - hardware / circuitry
-  - barnacle 3D printing
+  - software
+  - hardware
+  - wood fabrication
+  - 3D modeling / printing
 - Tracey
-  - arduino programming
-  - hardware / circuitry
-  - resin barnacle fabrication 
+  - software
+  - hardware
+  - resin fabrication
 - Max
-  - arduino programming
-  - hardware / circuitry
-  - laser cutting / wood fabrication
-  - resin barnacle fabrication
+  - software
+  - hardware
+  - wood fabrication
+  - resin fabrication
+
+Work tasks (sample):
+- Rayyan
+  - postcards
+  - design guidelines
+  - color choices and painting
+  - aesthetic design decisions
+  - video material
+  - process book
+- Sarah
+  - pulley prototyping and fabrication
+  - laser cutting wood components for frame and net
+- Tracey
+  - software simulation
+-
 Project management:
   - biweekly sprints
   - weekly meeting notes
-However, our sprint tracking kind of fell off at the end of the semester, and we missed some meeting notes. The past 2-3 weeks has involved almost daily work sessions as we started to ramp up final implementation stages.
+Note: However, our sprint tracking kind of fell off at the end of the semester, and we did not post some meeting notes. The past 2-3 weeks has involved almost daily work sessions as we ramped up final implementation stages.
+
 5. File Manifest
 • This should be essentially a table of contents as to where all the files for this project live and their
 names.
