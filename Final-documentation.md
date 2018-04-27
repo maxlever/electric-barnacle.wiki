@@ -32,6 +32,13 @@ _• Should include information on testing_
 process videos:
 https://photos.google.com/share/AF1QipOIEty0jOn182WQQ1BJOsAPco-DPKStQRjMiOpnYz1pWTH90MGcawUF9vIkKmS5XA?key=ckJycGFXQy04OHNfNzJSS1V2ZmZIZkh3b1RQUWF3
 
+## diagrams
+
+## design decisions
+
+## Testing
+
+## walkthrough
 
 ## Sprints
 
