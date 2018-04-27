@@ -1,8 +1,8 @@
 
 # 1. Project Summary
 
-• This should be a summary of the team’s idea and the final version created this semester
-• Many projects can be better explained with the use of a diagram in the summary
+_• This should be a summary of the team’s idea and the final version created this semester_
+_• Many projects can be better explained with the use of a diagram in the summary_
 
 (we are all in the same boat) is a biomimetic art installation which represents an ecosystem in which different organisms in a food chain affect each other. The version created for the senior show immerses the visitor in an underwater experience where creatures shriek and creak as they grow and shrink based on the other organisms present. The installation features a PVC pipe prism holding up a wooden frame with 25 pulleys controlling a growing/retracting string net and lights, a small mat on which to sit on, postcards on marine biology information, and a combination of clear and white barnacles with animated mouths and lit up with lights, along with proximity sensors (not set up at the moment).
 
@@ -10,9 +10,9 @@ final installation videos:
 https://photos.app.goo.gl/GPMdTaKFqqiGf9su6
 
 # 2. Background Information
-• This section should include any research the team has done into competitors, technologies, surveys,
-statistics, interviews, etc. in the form of a summary from last semester
-• Include any new information from this semester
+_• This section should include any research the team has done into competitors, technologies, surveys,_
+_statistics, interviews, etc. in the form of a summary from last semester_
+_• Include any new information from this semester_
 
 Research was based on a combination of art research, biology research, and technology research.
 - Art research included biomimetic work such as the robot anemone at MIT and ruth asawa's wire sculptures.
@@ -20,13 +20,13 @@ Research was based on a combination of art research, biology research, and techn
 - Technology research included looking for different types of hardware and components to implement mechanisms. This included a lot of research into arduino capabilities, but also into mechanical engineering concepts and devices such as gears (revolution change), pulleys, and elastic springs, as well as some research and tests into different mold-making (silicone) and casting (2-part polyurethane, epoxy, 3d print) processes.
 
 # 3. Design Process and Information
-• This section should include all information about the design process of the project
-• This can be split based on milestones, sprints, features, process phases, or any other way to makes sense
-to the team and the format of the document
-• Common information includes: brainstorming, personas, specifications, use cases, wireframes,
-development
-• Should include walkthrough information for the current MVP
-• Should include information on testing
+_• This section should include all information about the design process of the project_
+_• This can be split based on milestones, sprints, features, process phases, or any other way to makes sense_
+_to the team and the format of the document_
+_• Common information includes: brainstorming, personas, specifications, use cases, wireframes,_
+_development_
+_• Should include walkthrough information for the current MVP_
+_• Should include information on testing_
 
 process videos:
 https://photos.google.com/share/AF1QipOIEty0jOn182WQQ1BJOsAPco-DPKStQRjMiOpnYz1pWTH90MGcawUF9vIkKmS5XA?key=ckJycGFXQy04OHNfNzJSS1V2ZmZIZkh3b1RQUWF3
@@ -67,8 +67,8 @@ Sprint 7 (4/20 - 4/26)
 - assemble and install in-gallery
 
 # 4. Team member tasks
-• Should include information on the role of each person and their specific work tasks
-• Should reference the team’s project management plan
+_• Should include information on the role of each person and their specific work tasks_
+_• Should reference the team’s project management plan_
 
 ## Roles:
 - Rayyan
@@ -118,5 +118,5 @@ Sprint 7 (4/20 - 4/26)
   - Note: Our sprint tracking kind of fell off at the end of the semester, and we did not post some meeting notes, instead relying on instant messaging. The last 3 weeks has involved almost daily work sessions/meetings as we ramped up final implementation stages.
 
 # 5. File Manifest
-• This should be essentially a table of contents as to where all the files for this project live and their names.
-• This is used for me to catalog and grade your final projects.
+_• This should be essentially a table of contents as to where all the files for this project live and their names._
+_• This is used for me to catalog and grade your final projects._
