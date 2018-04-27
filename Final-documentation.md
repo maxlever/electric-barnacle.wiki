@@ -1,10 +1,23 @@
 1. Project Summary
+
 • This should be a summary of the team’s idea and the final version created this semester
 • Many projects can be better explained with the use of a diagram in the summary
+
+(we are all in the same boat) is a biomimetic art installation which represents an ecosystem in which different organisms in a food chain affect each other. The version created for the senior show immerses the visitor in an underwater experience where creatures shriek and creak as they grow and shrink based on the other organisms present. The installation features a PVC pipe prism holding up a wooden frame with 25 pulleys controlling a growing/retracting string net and lights, a small mat on which to sit on, postcards on marine biology information, and a combination of clear and white barnacles with animated mouths and lit up with lights, along with proximity sensors (not set up at the moment).
+
+videos:
+https://photos.app.goo.gl/GPMdTaKFqqiGf9su6
+
 2. Background Information
 • This section should include any research the team has done into competitors, technologies, surveys,
 statistics, interviews, etc. in the form of a summary from last semester
 • Include any new information from this semester
+
+Research was based on a combination of art research, biology research, and technology research. 
+- Art research included biomimetic work such as the robot anemone at MIT and ruth asawa's wire sculptures. 
+- The central biological component is trophic cascade, which designates the interrelation of organisms in a foodchain. 
+- Technology research included looking for different types of hardware and components to implement mechanisms. This included a lot of research into arduino capabilities, but also into mechanical engineering concepts and devices such as gears (revolution change), pulleys, and elastic springs, as well as some research and tests into different mold-making (silicone) and casting (2-part polyurethane, epoxy, 3d print) processes.
+
 3. Design Process and Information
 • This section should include all information about the design process of the project
 • This can be split based on milestones, sprints, features, process phases, or any other way to makes sense
@@ -13,9 +26,58 @@ to the team and the format of the document
 development
 • Should include walkthrough information for the current MVP
 • Should include information on testing
+Sprint 1 (01/28 — 02/11)
+Sprint 2 (02/11 — 02/25)
+set design direction
+test silicone mold and resin
+Sprint 3 (2/25 - 3/11)
+prototype little net with LEDs and servos
+Sprint 4 (3/11 - 3/25)
+make postcards
+prototype pulley system
+test proximity sensor
+Sprint 5 (3/25 - 4/07)
+prepare poster for rise
+continue pulley prototype
+Sprint 6 (4/07 - 4/20)
+test new pulley prototype
+write code for wavy net / twinkling LED pattern
+send proposal to design show team (accepted... or so we thought)
+get 3d prints, start making silicone molds and resin
+Sprint 7 (4/20 - 4/26)
+simplify pulley by removing gears
+test pulleys & lights
+acquire PVC pipes and paint
+assemble and install in-gallery
+
 4. Team member tasks
 • Should include information on the role of each person and their specific work tasks
 • Should reference the team’s project management plan
+
+Roles:
+- Rayyan
+  - graphics
+  - knitting
+  - art direction
+  - biology references
+- Sarah
+  - laser cutting / wood fabrication
+  - arduino programming
+  - hardware / circuitry
+  - barnacle 3D printing
+- Tracey
+  - arduino programming
+  - hardware / circuitry
+  - resin barnacle fabrication 
+- Max
+  - arduino programming
+  - hardware / circuitry
+  - laser cutting / wood fabrication
+  - resin barnacle fabrication
+Project management:
+  - biweekly sprints
+  - weekly meeting notes
+However, our sprint tracking kind of fell off at the end of the semester, and we missed some meeting notes. The past 2-3 weeks has involved almost daily work sessions as we started to ramp up final implementation stages.
 5. File Manifest
 • This should be essentially a table of contents as to where all the files for this project live and their
 names.
