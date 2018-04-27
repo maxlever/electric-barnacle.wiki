@@ -27,6 +27,8 @@ development
 • Should include walkthrough information for the current MVP
 • Should include information on testing
 
+### Sprints 
+
 Sprint 1 (01/28 — 02/11)
 
 Sprint 2 (02/11 — 02/25)
@@ -92,9 +94,15 @@ Work tasks (sample):
 - Sarah
   - pulley prototyping and fabrication
   - laser cutting wood components for frame and net
+  -
 - Tracey
-  - software simulation
--
+  - software simulation of ecosystem
+  - meeting notes tracking
+  - proximity sensor testing
+  - LED and servo wiring / soldering for net
+- Max
+  - lights/pulleys system simulation (processing) and hardware code (arduino)
+
 Project management:
   - biweekly sprints
   - weekly meeting notes
