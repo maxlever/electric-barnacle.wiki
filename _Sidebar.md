@@ -1,6 +1,10 @@
-# Meeting notes
+# Final documentation
 
 [[Final documentation]]
+
+tbd sections
+
+# Meeting notes
 
 [[4 26 18 meeting notes]]
 
@@ -53,6 +57,7 @@
 [[1 15 18 meeting notes]]
 
 [[11 29 17 minutes]]
+
 
 
 # Other / Fall
