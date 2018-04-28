@@ -1,6 +1,8 @@
 Saturday, April 21
 
-Tracey:
+Sarah
+- troubleshooting pulleys
+Tracey
 - made 3 clear resin barnacles
 Rayyan
 - sewing conductive thread

@@ -1,9 +1,11 @@
 Friday, April 20
 Sarah
 - obtain 1.5x scale 3d print
+- troubleshooting pulleys
 Tracey
 - made 2 clear resin barnacles
 Max
+- test led matrix
 - simulated pulleys and lights in processing    
 ```
 // dist of each point from center
