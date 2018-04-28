@@ -1,48 +1,52 @@
 
 # 1. Project Summary
-
+<!--
 _• This should be a summary of the team’s idea and the final version created this semester_
-_• Many projects can be better explained with the use of a diagram in the summary_
+_• Many projects can be better explained with the use of a diagram in the summary_ -->
 ## summary
 
 _we are all in the same boat_ is a biomimetic art installation which represents an ecosystem in which different organisms in a food chain affect each other. The version created for the senior show immerses the visitor in an underwater experience where creatures shriek and creak as they grow and shrink based on the other organisms present. The installation features a PVC pipe prism holding up a wooden frame with 25 pulleys controlling a growing/retracting string net and lights, a small mat on which to sit on, postcards on marine biology information, and a combination of clear and white barnacles with animated mouths and lit up with lights, along with proximity sensors (not set up at the moment).
 
+The audience plays the role of an outsider to this system, disrupting
+the natural behavior of the barnacles and their prey, zooplankton. Barnacles will open up to feed or hide within their shells, and zooplankton masses will ripple in wave-like motions above them. The entire piece allows audience members to walk around the barnacle clusters and sit/stand underneath the zooplankton.
+
 final installation videos:
 https://photos.app.goo.gl/GPMdTaKFqqiGf9su6
 
+_we are all in the same boat_ addresses isolation. We pigeon-hole ourselves into a single discipline—she’s a scientist, they’re an artist, he’s a historian—and as a result isolate ourselves from worlds of knowledge we could and should contribute to. Similarly, we isolate ourselves from our environment. We believe that humanity and nature are separate; that if we can’t see the results of our actions, they must have had no consequence. In reality, every organism’s behavior impacts another’s, which impacts another’s, which impacts another’s—and so forth.
+Through our interdisciplinary approach, we have created an interactive fine art installation based on the interactions of barnacles, plankton, and human beings. the installation shows us one way in which we impact life around us. Viewers walk away with greater perspective on their own impact on the world’s ecosystems, but also walk away with greater understanding of the importance of organisms they may not have ever thought about.
+
+
 # 2. Background Information
-_• This section should include any research the team has done into competitors, technologies, surveys,_
+<!-- _• This section should include any research the team has done into competitors, technologies, surveys,_
 _statistics, interviews, etc. in the form of a summary from last semester_
-_• Include any new information from this semester_
+_• Include any new information from this semester_ -->
 
 Research was based on a combination of art research, biology research, and technology research.
 - Art research included biomimetic work such as the robot anemone at MIT and ruth asawa's wire sculptures. Same as fall research.
 ![](media/04-05-rise.png)
 - The central biological component is trophic cascade, which designates the interrelation of organisms in a foodchain. Same as fall research.
 
-#### trophic cascades
-a trophic cascade describes the inter- action of predator and prey, as a food chain would, but also describes indi- rect interactions between several lay- ers of the food chain.
-#### fear
-it may seem esoteric, but fear is an important element of interspecies in- teractions. it doesn’t only a ect preda- tor-prey relationships: fear can have a cascading e ect on all parts of an eco- system.
-#### plankton
-plankton is a catch-all term for small organisms that  oat through the cur- rent. it isn’t the name of a particular species, or even a family or genus. any organism that’s small enough to be completely at the whim of the waves is considered plankton.
+    ##### trophic cascades
+    a trophic cascade describes the inter- action of predator and prey, as a food chain would, but also describes indi- rect interactions between several lay- ers of the food chain.
+    ##### fear
+    it may seem esoteric, but fear is an important element of interspecies in- teractions. it doesn’t only a ect preda- tor-prey relationships: fear can have a cascading e ect on all parts of an eco- system.
+    ##### plankton
+    plankton is a catch-all term for small organisms that  oat through the cur- rent. it isn’t the name of a particular species, or even a family or genus. any organism that’s small enough to be completely at the whim of the waves is considered plankton.
 
 - Technology research included looking for different types of hardware and components to implement mechanisms. This included research into arduino capabilities (I2C, servo shield), but also into mechanical engineering concepts and devices such as gears (revolution change: engineering book), pulleys, and elastic springs, as well as some research and tests into different mold-making (silicone) and casting (2-part polyurethane, epoxy, 3d print) processes.
 
 # 3. Design Process and Information
-_• This section should include all information about the design process of the project_
+<!-- _• This section should include all information about the design process of the project_
 _• This can be split based on milestones, sprints, features, process phases, or any other way to makes sense_
 _to the team and the format of the document_
 _• Common information includes: brainstorming, personas, specifications, use cases, wireframes,_
 _development_
 _• Should include walkthrough information for the current MVP_
-_• Should include information on testing_
+_• Should include information on testing_ -->
 
 the design was pretty set by the end of last semester so most of this information can be found in Fall documentation.
 
-(process videos:
-https://photos.google.com/share/AF1QipOIEty0jOn182WQQ1BJOsAPco-DPKStQRjMiOpnYz1pWTH90MGcawUF9vIkKmS5XA?key=ckJycGFXQy04OHNfNzJSS1V2ZmZIZkh3b1RQUWF3
-)
 
 ## Sprints: rough summary
 See meeting notes instead
@@ -80,9 +84,13 @@ Sprint 7 (4/20 - 4/26)
 - acquire PVC pipes and paint
 - assemble and install in-gallery
 
+(process videos:
+https://photos.google.com/share/AF1QipOIEty0jOn182WQQ1BJOsAPco-DPKStQRjMiOpnYz1pWTH90MGcawUF9vIkKmS5XA?key=ckJycGFXQy04OHNfNzJSS1V2ZmZIZkh3b1RQUWF3
+)
+
 # 4. Team member tasks
-_• Should include information on the role of each person and their specific work tasks_
-_• Should reference the team’s project management plan_
+<!-- _• Should include information on the role of each person and their specific work tasks_
+_• Should reference the team’s project management plan_ -->
 
 ## Roles:
 - Rayyan
@@ -132,10 +140,10 @@ _• Should reference the team’s project management plan_
   - Note: Our sprint tracking became difficult at a certain point in april because things were changing fast, and instead we relied on instant messaging. The last 3 weeks has involved almost daily work sessions/meetings as we ramped up final implementation stages.
 
 # 5. File Manifest
-_• This should be essentially a table of contents as to where all the files for this project live and their names._
-_• This is used for me to catalog and grade your final projects._
+<!-- _• This should be essentially a table of contents as to where all the files for this project live and their names._
+_• This is used for me to catalog and grade your final projects._ -->
 
-If you clone this wiki repo, the code and media directories include most of the relevant dated files, except some small test files from the beginning of the semester that aren't that interesting. The meeting notes also include other external files from trello. 
+If you clone this wiki repo, the code and media directories include most of the relevant dated files, except some small test files from the beginning of the semester that aren't that interesting. The meeting notes also include other external files from trello.
 
 # 6. Reflection
 
