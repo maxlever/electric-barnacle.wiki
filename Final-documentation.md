@@ -47,6 +47,7 @@ _• Should include information on testing_ -->
 
 the design was pretty set by the end of last semester so most of this information can be found in Fall documentation. Overall this semester's process was engineering and execution-focused. We did many tests with servos, pulleys, and nets, produced videos, postcards, made silicone molds and resin barnacles.
 
+As described above, the current MVP includes the lit animated zooplankton net and the lit animated barnacles, and the visitor is asked to sit underneath the zooplankton and experience the ecosystem. 
 
 ## Sprints: rough summary
 See meeting notes instead
