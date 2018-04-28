@@ -2,8 +2,6 @@
 
 [[Final documentation]]
 
-tbd sections
-
 # Meeting notes
 
 [[4 26 18 meeting notes]]
