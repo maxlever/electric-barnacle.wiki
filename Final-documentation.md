@@ -46,7 +46,7 @@ _• Should include walkthrough information for the current MVP_
 _• Should include information on testing_ -->
 
 ## design
-the design was pretty set by the end of last semester so most of this information can be found in Fall documentation. Overall this semester's process was engineering and execution-focused. See fall design process section -->
+the design was pretty set by the end of last semester so most of this information can be found in Fall documentation. Overall this semester's process was engineering and execution-focused. See fall design process section in sidebar -->
 
 certainly, some branding work was done. see [mood boards](media/02-19-moodboards.pdf)
 
