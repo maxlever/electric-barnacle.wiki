@@ -1,6 +1,7 @@
 Sunday, April 22
+
 Sarah
-- troubleshooting pulleys 
+- troubleshooting pulleys
 Tracey, Max
 - made 2 molds
 - made 5 clear resin barnacles

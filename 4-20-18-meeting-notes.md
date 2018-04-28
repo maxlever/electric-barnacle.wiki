@@ -1,4 +1,5 @@
 Friday, April 20
+
 Sarah
 - obtain 1.5x scale 3d print
 - troubleshooting pulleys
