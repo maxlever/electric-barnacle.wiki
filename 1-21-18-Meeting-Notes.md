@@ -5,11 +5,13 @@
   - Female headers
   - Wires with headers
   - Pulleys?
-  
+
 - Got a servo to work with soft potentiometer input
-- Move stick through a hole with servo 
+- Move stick through a hole with servo
 - Prototyped a servo pulley system
 - Prototyped 4 servo pulleys attached to net
+![](media/01-21-net-servo-proto-2.jpg)
+[video](media/net_servo_proto.mp4)
 - Rayyan worked on a small yarn version of the net
 - Max ordered a soldering kit. Yay!
 

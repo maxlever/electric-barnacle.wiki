@@ -123,7 +123,7 @@ _• Should reference the team’s project management plan_
 ## Project management
   - biweekly sprints
   - weekly meeting notes
-  - Note: Our sprint tracking kind of fell off at the end of the semester, and we did not post some meeting notes, instead relying on instant messaging. The last 3 weeks has involved almost daily work sessions/meetings as we ramped up final implementation stages.
+  - Note: Our sprint tracking kind of fell at a certain point and instead we relied on instant messaging. The last 3 weeks has involved almost daily work sessions/meetings as we ramped up final implementation stages.
 
 # 5. File Manifest
 _• This should be essentially a table of contents as to where all the files for this project live and their names._
@@ -157,4 +157,3 @@ _• This is used for me to catalog and grade your final projects._
 - things we wish the class did better
     - more guidance in general. we were given very little information and spent a long time figuring out engineering details that could have been cleared up much earlier. This left very little room for design.
     - lack of constraints made it hard to assess whether we were going in the right direction, and how to get there
-    -

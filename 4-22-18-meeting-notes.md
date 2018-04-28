@@ -1,10 +1,13 @@
 Sunday, April 22
-
+Sarah
+- troubleshooting pulleys 
 Tracey, Max
 - made 2 molds
 - made 5 clear resin barnacles
+Rayyan, Tracey, Max
+- painted frame and other stuff with brand blue paint
 Rayyan
-- painted frame blue
+- prepare and design process book & presentation
 Max
 - converted processing code to arduino for lights
 ```

@@ -45,7 +45,7 @@ void print_range () {
   Serial.println(inches);
 }
 ```
-This code lights up an LED when it receives a 0 message.
+This code lights up an LED when it receives a 0 message. This is the slave machine.
 ```
 #include <Wire.h>
 int ledPin = 3;
@@ -75,18 +75,26 @@ void receiveEvent(int howMany) {
   Serial.println(x);         
 }
 ```
+
+### Scouting out location
+
+Once the rest of the senior show was setup we looked at the space we had left and how our piece would fit in.
+![](media/04-25-gallery-scouting-3.jpg)
+![](media/04-25-gallery-scouting2.jpg)
+![](media/04-25-gallery-scouting.jpg)
+
 ### last minute changes
 
 Today, we learn, at 4pm, that we are not allowed to attach or hang our frame from the ceiling or attach anything heavy to the wall, or otherwise do anything which "seems like construction" or "looks heavy duty".
 
 We went back and forth with chris franson and doug scott about ideas:
 - shelf (rejected: too much attachment to wall, "need heavy duty anchors")
-![](media/IMG_0758.jpg)
+![](media/04-25-struct-idea.jpg)
 - half-shelf (rejected, still attached to wall)
-![](media/IMG_0763.jpg)
+![](media/04-25-other-struct-idea.jpg)
 - freestanding PVC / wood (accepted)
-![](media/IMG_0777.jpg)
+![](media/04-25-pvc-struct.jpg)
 
 Finally, we decided on 8x3x3 PVC structure and the frame can stand inside and be held by planks sitting on box.
-like this: ![](media/IMG_0780.jpg) but not this, because too small
-![](media/IMG_0779.jpg)
+like this: ![](media/04-25-frame-setup.jpg) but not this, because too small
+![](media/04-25-alt-frame-setup.jpg)
