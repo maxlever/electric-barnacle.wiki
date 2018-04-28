@@ -45,9 +45,13 @@ _development_
 _• Should include walkthrough information for the current MVP_
 _• Should include information on testing_ -->
 
-the design was pretty set by the end of last semester so most of this information can be found in Fall documentation. Overall this semester's process was engineering and execution-focused. We did many tests with servos, pulleys, and nets, produced videos, postcards, made silicone molds and resin barnacles.
+## design
+the design was pretty set by the end of last semester so most of this information can be found in Fall documentation. Overall this semester's process was engineering and execution-focused. See fall design process section --> 
 
-As described above, the current MVP includes the lit animated zooplankton net and the lit animated barnacles, and the visitor is asked to sit underneath the zooplankton and experience the ecosystem. 
+## testing
+We did many tests with servos, pulleys, and nets, made silicone molds and resin barnacles. We ran into a lot of trouble with getting exact measurements such that the pulleys worked and eventually scrapped the revolution-increase idea. servos worked at a small scale in our little net test but drained too much power at a larger scale, so we scaled down the number of animated nodes in the net.
+## walkthrough
+As described above, the current MVP includes the lit animated zooplankton net and the lit animated barnacles, and the visitor is asked to sit underneath the zooplankton and experience the ecosystem.
 
 ## Sprints: rough summary
 See meeting notes instead
