@@ -1,4 +1,11 @@
 Tuesday, April 24th, 2018
+Tracey, Sarah
+- wire up servos & fiber & LEDs in barnacle box
+Tracey
+- Solder wires for servos/leds
+- attach frame box
+Sarah
+- glue strings to pulleys
 
-- made 10 white resin barnacles & 1 clear
+Tracey, Sarah, Max
 - present to class
