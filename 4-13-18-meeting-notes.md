@@ -33,7 +33,7 @@
 
 ### integration
 * Determine how we are connecting the 3 different Arduinos and passing our inputs/outputs
-  * Wi-Fi? 
+  * Wi-Fi?
   * bluetooth?
   * serial input/output
 * Full system test: sensor --> barnacles <--> net

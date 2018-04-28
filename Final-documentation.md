@@ -16,9 +16,9 @@ _statistics, interviews, etc. in the form of a summary from last semester_
 _• Include any new information from this semester_
 
 Research was based on a combination of art research, biology research, and technology research.
-- Art research included biomimetic work such as the robot anemone at MIT and ruth asawa's wire sculptures.
-- The central biological component is trophic cascade, which designates the interrelation of organisms in a foodchain.
-- Technology research included looking for different types of hardware and components to implement mechanisms. This included a lot of research into arduino capabilities, but also into mechanical engineering concepts and devices such as gears (revolution change), pulleys, and elastic springs, as well as some research and tests into different mold-making (silicone) and casting (2-part polyurethane, epoxy, 3d print) processes.
+- Art research included biomimetic work such as the robot anemone at MIT and ruth asawa's wire sculptures. Same as fall research.
+- The central biological component is trophic cascade, which designates the interrelation of organisms in a foodchain. Same as fall research.
+- Technology research included looking for different types of hardware and components to implement mechanisms. This included research into arduino capabilities (I2C, servo shield), but also into mechanical engineering concepts and devices such as gears (revolution change: engineering book), pulleys, and elastic springs, as well as some research and tests into different mold-making (silicone) and casting (2-part polyurethane, epoxy, 3d print) processes.
 
 # 3. Design Process and Information
 _• This section should include all information about the design process of the project_
@@ -32,24 +32,17 @@ _• Should include information on testing_
 process videos:
 https://photos.google.com/share/AF1QipOIEty0jOn182WQQ1BJOsAPco-DPKStQRjMiOpnYz1pWTH90MGcawUF9vIkKmS5XA?key=ckJycGFXQy04OHNfNzJSS1V2ZmZIZkh3b1RQUWF3
 
-## diagrams
-
-## design decisions
-
-## Testing
-
-## walkthrough
-
-## Sprints
+## Sprints: rough summary
+See meeting notes instead
 
 Sprint 1 (01/28 — 02/11)
-
+ - planned and prototyped small scale system
 Sprint 2 (02/11 — 02/25)
 - set design direction
 - test silicone mold and resin
 
 Sprint 3 (2/25 - 3/11)
-- prototype little rectangle net with LEDs and servos
+- further prototype little rectangle net with LEDs and servos
 - circular net test
 
 Sprint 4 (3/11 - 3/25)
@@ -123,13 +116,15 @@ _• Should reference the team’s project management plan_
 ## Project management
   - biweekly sprints
   - weekly meeting notes
-  - Note: Our sprint tracking kind of fell at a certain point and instead we relied on instant messaging. The last 3 weeks has involved almost daily work sessions/meetings as we ramped up final implementation stages.
+  - Note: Our sprint tracking became difficult at a certain point in april because things were changing fast, and instead we relied on instant messaging. The last 3 weeks has involved almost daily work sessions/meetings as we ramped up final implementation stages.
 
 # 5. File Manifest
 _• This should be essentially a table of contents as to where all the files for this project live and their names._
 _• This is used for me to catalog and grade your final projects._
 
-# (6. Reflection)
+If you clone this wiki repo, the code and media directories include most of the relevant dated files, except some small test files from the beginning of the semester that aren't that interesting. some media was embedded in the meeting notes but some were not.
+
+# 6. Reflection
 
 - things we did well
     - good planning at the beginning of the semester, and good focus throughout
@@ -150,6 +145,8 @@ _• This is used for me to catalog and grade your final projects._
     - less organized towards second half of semester
 - things we learned
     - a lot of engineering details, which took up a lot of time and unexpectedly constrained our design process
+    - we could have achieved a similar effect with less engineering work and more simplified designs
+    - we focused on engineering iterations but thought less about experience design iterations
 - things we liked about the class
     - hardware resources and 3d printing readily available
     - encouraging interdisciplinary work
