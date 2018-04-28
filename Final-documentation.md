@@ -58,7 +58,7 @@ but most of the time was spent on execution and engineering.
 We did many tests with servos, pulleys, and nets, made silicone molds and resin barnacles. We ran into a lot of trouble with getting exact measurements such that the pulleys worked and eventually scrapped the revolution-increase idea. servos worked at a small scale in our little net test but drained too much power at a larger scale, so we scaled down the number of animated nodes in the net.
 
 ## walkthrough
-As described above, the current MVP includes the lit animated zooplankton net and the lit animated barnacles, and the visitor is asked to sit underneath the zooplankton and experience the ecosystem, or stand around and look. They are encouraged to take postcards with them to learn about the biological organisms and phenomena on display.
+As described above, the current MVP includes the lit animated zooplankton net and the lit animated barnacles, and the visitor is asked to sit underneath the zooplankton and experience the ecosystem, or stand around and look. They are encouraged to take some postcards with them to learn about the biological organisms and phenomena on display.
 
 ## Sprints: rough summary
 See meeting notes for detailed info
