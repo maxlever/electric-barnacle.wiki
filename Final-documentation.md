@@ -17,7 +17,16 @@ _• Include any new information from this semester_
 
 Research was based on a combination of art research, biology research, and technology research.
 - Art research included biomimetic work such as the robot anemone at MIT and ruth asawa's wire sculptures. Same as fall research.
+![](media/04-05-rise.png)
 - The central biological component is trophic cascade, which designates the interrelation of organisms in a foodchain. Same as fall research.
+
+#### trophic cascades
+a trophic cascade describes the inter- action of predator and prey, as a food chain would, but also describes indi- rect interactions between several lay- ers of the food chain.
+#### fear
+it may seem esoteric, but fear is an important element of interspecies in- teractions. it doesn’t only a ect preda- tor-prey relationships: fear can have a cascading e ect on all parts of an eco- system.
+#### plankton
+plankton is a catch-all term for small organisms that  oat through the cur- rent. it isn’t the name of a particular species, or even a family or genus. any organism that’s small enough to be completely at the whim of the waves is considered plankton.
+
 - Technology research included looking for different types of hardware and components to implement mechanisms. This included research into arduino capabilities (I2C, servo shield), but also into mechanical engineering concepts and devices such as gears (revolution change: engineering book), pulleys, and elastic springs, as well as some research and tests into different mold-making (silicone) and casting (2-part polyurethane, epoxy, 3d print) processes.
 
 # 3. Design Process and Information
@@ -29,14 +38,18 @@ _development_
 _• Should include walkthrough information for the current MVP_
 _• Should include information on testing_
 
-process videos:
+the design was pretty set by the end of last semester so most of this information can be found in Fall documentation.
+
+(process videos:
 https://photos.google.com/share/AF1QipOIEty0jOn182WQQ1BJOsAPco-DPKStQRjMiOpnYz1pWTH90MGcawUF9vIkKmS5XA?key=ckJycGFXQy04OHNfNzJSS1V2ZmZIZkh3b1RQUWF3
+)
 
 ## Sprints: rough summary
 See meeting notes instead
 
 Sprint 1 (01/28 — 02/11)
- - planned and prototyped small scale system
+- planned and prototyped small scale system
+
 Sprint 2 (02/11 — 02/25)
 - set design direction
 - test silicone mold and resin
@@ -122,7 +135,7 @@ _• Should reference the team’s project management plan_
 _• This should be essentially a table of contents as to where all the files for this project live and their names._
 _• This is used for me to catalog and grade your final projects._
 
-If you clone this wiki repo, the code and media directories include most of the relevant dated files, except some small test files from the beginning of the semester that aren't that interesting. some media was embedded in the meeting notes but some were not.
+If you clone this wiki repo, the code and media directories include most of the relevant dated files, except some small test files from the beginning of the semester that aren't that interesting. The meeting notes also include other external files from trello. 
 
 # 6. Reflection
 
