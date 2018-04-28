@@ -45,7 +45,7 @@ _development_
 _• Should include walkthrough information for the current MVP_
 _• Should include information on testing_ -->
 
-the design was pretty set by the end of last semester so most of this information can be found in Fall documentation.
+the design was pretty set by the end of last semester so most of this information can be found in Fall documentation. Overall this semester's process was engineering and execution-focused. We did many tests with servos, pulleys, and nets, produced videos, postcards, made silicone molds and resin barnacles.
 
 
 ## Sprints: rough summary
