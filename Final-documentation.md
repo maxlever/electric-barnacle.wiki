@@ -132,7 +132,29 @@ _• This is used for me to catalog and grade your final projects._
 # (6. Reflection)
 
 - things we did well
+    - good planning at the beginning of the semester, and good focus throughout
+    - we recovered well from very last minute setbacks, improvising:
+        - a PVC pipe structure
+        - a pared-down net animation
+        - a sitting experience (we wrote "please sit here") rather than a standing one, which made the lights stand out more, and showed off the complexity of the mechanisms
+    - execution turned out very well despite complications
+    - we received positive feedback from students and faculty members
 - things we can improve on
+    - did not leave room for complications / pivoting / simplifying:
+        - a lot of setbacks we couldn't predict but could have prepared for:
+            - pulleys not working properly, requiring many repeated iterations
+            - long time to set up entire pulley + net system
+            - bureaucratic difficulties with gallery
+            - long-drying resin
+    - should have had a replanning stage where we reevaluated. We could have simplified the amount of pulleys and the complexity of the entire system. a lot of effort was put in to it when simplifying it would have made things easier
+    - less organized towards second half of semester
 - things we learned
+    - a lot of engineering details, which took up a lot of time and unexpectedly constrained our design process
 - things we liked about the class
+    - hardware resources and 3d printing readily available
+    - encouraging interdisciplinary work
+    - very little constraints
 - things we wish the class did better
+    - more guidance in general. we were given very little information and spent a long time figuring out engineering details that could have been cleared up much earlier. This left very little room for design.
+    - lack of constraints made it hard to assess whether we were going in the right direction, and how to get there
+    -
