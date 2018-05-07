@@ -28,9 +28,9 @@ Research was based on a combination of art research, biology research, and techn
 - The central biological component is trophic cascade, which designates the interrelation of organisms in a foodchain. Same as fall research.
 
     ##### trophic cascades
-    a trophic cascade describes the inter- action of predator and prey, as a food chain would, but also describes indi- rect interactions between several lay- ers of the food chain.
+    a trophic cascade describes the interaction of predator and prey, as a food chain would, but also describes indirect interactions between several layers of the food chain.
     ##### fear
-    it may seem esoteric, but fear is an important element of interspecies in- teractions. it doesn’t only a ect preda- tor-prey relationships: fear can have a cascading e ect on all parts of an eco- system.
+    it may seem esoteric, but fear is an important element of interspecies in- teractions. it doesn’t only affect predator-prey relationships: fear can have a cascading effect on all parts of an ecosystem.
     ##### plankton
     plankton is a catch-all term for small organisms that  oat through the cur- rent. it isn’t the name of a particular species, or even a family or genus. any organism that’s small enough to be completely at the whim of the waves is considered plankton.
 
